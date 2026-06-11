@@ -1,0 +1,27 @@
+{
+  "name": "mcp-starter",
+  "version": "1.0.0",
+  "description": "Generic MCP server template — configure config.ts, run index, deploy",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "start": "node dist/src/index.js",
+    "dev":   "tsx src/index.ts",
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "index": "tsx indexer/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.1",
+    "better-sqlite3": "^9.6.0",
+    "express": "^4.21.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
